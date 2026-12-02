@@ -966,6 +966,10 @@ bundle exec jekyll build
 bundle exec jekyll serve
 
 # Output directory: _site/
+
+# Preview: serve, open the browser, and reload it on every save
+# (output in /tmp/homepage-site, outside Dropbox)
+./serve.sh
 ```
 
 ---
